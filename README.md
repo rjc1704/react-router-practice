@@ -110,15 +110,18 @@ git checkout solution-실습03 -- src/
 **Q. `Uncaught Error: useNavigate() may be used only in the context of a <Router> component.`**
 → `main.jsx`에서 `<App />`을 `<BrowserRouter>`로 감싸지 않았거나, 테스트 중 컴포넌트가 Router 바깥에 있습니다.
 
-**Q. React Router v7이 설치됐는데 왜 v6 문법을 쓰나요?**
-→ v7의 `react-router`은 v6의 선언적 API(`BrowserRouter`, `Routes`, `Route` 등)를 100% 하위 호환 재노출합니다. 이 실습에서는 **URL ↔ 컴포넌트 매핑**이라는 핵심 개념을 흐리지 않기 위해 v6 스타일로 배웁니다.
+**Q. React Router v8인데 왜 `BrowserRouter` / `Routes` 문법을 쓰나요?**
+→ v8에서도 선언적 API(`BrowserRouter`, `Routes`, `Route`)는 그대로입니다. 이 실습에서는 **URL ↔ 컴포넌트 매핑**을 배우기 위해 이 스타일을 씁니다. `createBrowserRouter` + loader/action 패턴은 유용하지만 심화적인 라우팅 기능은 Next.js 로 넘어가면서 다른 방식으로 배우게 되어 생략합니다.
 
 **Q. import는 어떻게 써야 하나요?**
-→ 모든 실습에서 `react-router`에서 import합니다.
+→ 모든 실습에서 `react-router`에서 import합니다. `RouterProvider`처럼 DOM에 묶인 데이터 라우터 API만 `react-router/dom`입니다.
 
 ```jsx
 // ✅ 올바른 import
 import { BrowserRouter, Routes, Route, Link, NavLink } from "react-router";
+
+// ❌ 이 실습에서는 사용하지 말 것
+import { createBrowserRouter } from "react-router";
 ```
 
 **Q. 카운트가 초기화됩니다.**
