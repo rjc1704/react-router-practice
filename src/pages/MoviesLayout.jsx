@@ -9,7 +9,7 @@
 //   App.jsx 에서 중첩 Route 구조를 작성하는 것이 핵심입니다.
 // ============================================================
 
-import { NavLink, Outlet } from 'react-router-dom'
+import { NavLink, Outlet } from 'react-router'
 import styles from '../styles/layout.module.css'
 
 const genreClass = ({ isActive }) =>

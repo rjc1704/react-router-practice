@@ -7,7 +7,7 @@
 
 import { useState } from 'react'
 // 실습#4에서 아래 import 주석을 해제하세요
-// import { useNavigate } from 'react-router-dom'
+// import { useNavigate } from 'react-router'
 import styles from '../styles/layout.module.css'
 
 function Home() {

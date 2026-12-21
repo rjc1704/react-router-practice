@@ -5,13 +5,13 @@
 // /login 으로 리다이렉트시키는 래퍼 컴포넌트.
 //
 // 학생 TODO (짧아요! 핵심은 Navigate 컴포넌트 사용):
-//   1) 'react-router-dom' 에서 Navigate 를 import
+//   1) 'react-router' 에서 Navigate 를 import
 //   2) 로그인 상태가 아니면 <Navigate to="/login" replace /> 를 return
 //   3) 로그인 상태면 children 을 그대로 return
 // ============================================================
 
 // 실습#7 TODO 1: Navigate 를 import 하세요
-// import { Navigate } from 'react-router-dom'
+// import { Navigate } from 'react-router'
 import { isLoggedIn } from '../lib/auth'
 
 function ProtectedRoute({ children }) {

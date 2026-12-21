@@ -108,14 +108,14 @@ git checkout solution-실습03 -- src/
 **Q. `Uncaught Error: useNavigate() may be used only in the context of a <Router> component.`**
 → `main.jsx`에서 `<App />`을 `<BrowserRouter>`로 감싸지 않았거나, 테스트 중 컴포넌트가 Router 바깥에 있습니다.
 
-**Q. React Router v7이 설치됐는데 왜 v6 문법을 쓰나요?**
-→ v7의 `react-router-dom`은 v6의 선언적 API(`BrowserRouter`, `Routes`, `Route` 등)를 100% 하위 호환 재노출합니다. 이 실습에서는 **URL ↔ 컴포넌트 매핑**이라는 핵심 개념을 흐리지 않기 위해 v6 스타일로 배웁니다. v7의 `createBrowserRouter` + loader/action 패턴은 다음 과정에서 다룹니다.
+**Q. React Router v8인데 왜 `BrowserRouter` / `Routes` 문법을 쓰나요?**
+→ v8에서도 선언적 API(`BrowserRouter`, `Routes`, `Route`)는 그대로입니다. 이 실습에서는 **URL ↔ 컴포넌트 매핑**을 배우기 위해 이 스타일을 씁니다. `createBrowserRouter` + loader/action 패턴은 다음 과정에서 다룹니다.
 
 **Q. import는 어떻게 써야 하나요?**
-→ 모든 실습에서 `react-router-dom`에서 import합니다. `react-router`(dom 없음)는 **사용하지 마세요** — 구글/AI 검색 시 v7 framework mode 예제가 혼재돼 혼란을 유발합니다.
+→ 모든 실습에서 `react-router`에서 import합니다. `RouterProvider`처럼 DOM에 묶인 데이터 라우터 API만 `react-router/dom`입니다.
 ```jsx
 // ✅ 올바른 import
-import { BrowserRouter, Routes, Route, Link, NavLink } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, Link, NavLink } from 'react-router'
 
 // ❌ 이 실습에서는 사용하지 말 것
 import { createBrowserRouter } from 'react-router'

@@ -9,8 +9,8 @@
 // 나머지 JSX/스타일은 모두 완성 상태입니다.
 // ============================================================
 
-// 실습#6 TODO 1: 'react-router-dom' 에서 useParams, useNavigate 를 import 하세요
-// import { useParams, useNavigate } from 'react-router-dom'
+// 실습#6 TODO 1: 'react-router' 에서 useParams, useNavigate 를 import 하세요
+// import { useParams, useNavigate } from 'react-router'
 import { findMovieById } from '../data/movies'
 import styles from '../styles/layout.module.css'
 

@@ -13,8 +13,8 @@
 //   실습#8: /search 라우트 추가
 // ============================================================
 
-// 실습#1 TODO: 'react-router-dom' 에서 Routes, Route 를 import 하세요
-// import { Routes, Route } from 'react-router-dom'
+// 실습#1 TODO: 'react-router' 에서 Routes, Route 를 import 하세요
+// import { Routes, Route } from 'react-router'
 
 // 실습#2부터 사용
 // import Header from './components/Header'

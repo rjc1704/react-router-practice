@@ -9,7 +9,7 @@
 // ============================================================
 
 // 실습#7 TODO 1: useNavigate 를 import 하세요
-// import { useNavigate, useLocation } from 'react-router-dom'
+// import { useNavigate, useLocation } from 'react-router'
 import * as auth from '../lib/auth'
 import styles from '../styles/layout.module.css'
 

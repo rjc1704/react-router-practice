@@ -7,12 +7,12 @@
 // 실습#8:  검색창 TODO 주석 해제
 // ============================================================
 
-// 실습#2 TODO 1: 'react-router-dom' 에서 Link 를 import 하세요.
+// 실습#2 TODO 1: 'react-router' 에서 Link 를 import 하세요.
 //                (실습#3에서 NavLink 로 교체합니다.)
-// import { Link } from 'react-router-dom'
+// import { Link } from 'react-router'
 
 // 실습#7 TODO: 로그인 상태 토글을 위해 아래 import 주석을 해제하세요.
-// import { useNavigate } from 'react-router-dom'
+// import { useNavigate } from 'react-router'
 // import { isLoggedIn, logout } from '../lib/auth'
 
 import styles from '../styles/layout.module.css'

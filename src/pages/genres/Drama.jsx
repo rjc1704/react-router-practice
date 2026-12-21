@@ -6,7 +6,7 @@
 // ============================================================
 
 // 실습#6 TODO 1: 아래 import 주석을 해제하세요
-// import { Link } from 'react-router-dom'
+// import { Link } from 'react-router'
 import { getMoviesByGenre } from '../../data/movies'
 import MovieCard from '../../components/MovieCard'
 import styles from '../../styles/layout.module.css'

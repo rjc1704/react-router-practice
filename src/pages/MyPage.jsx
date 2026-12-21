@@ -5,7 +5,7 @@
 // 학생이 이 파일 자체를 고칠 필요는 없습니다.
 // ============================================================
 
-import { useNavigate } from 'react-router-dom'
+import { useNavigate } from 'react-router'
 import * as auth from '../lib/auth'
 import styles from '../styles/layout.module.css'
 import MovieCard from '../components/MovieCard'

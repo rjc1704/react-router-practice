@@ -5,7 +5,7 @@
 // 가장 마지막에 추가하면 됩니다. (실습#7)
 // ============================================================
 
-import { Link } from 'react-router-dom'
+import { Link } from 'react-router'
 import styles from '../styles/layout.module.css'
 
 function NotFound() {

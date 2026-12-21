@@ -10,7 +10,7 @@
 // ============================================================
 
 // 실습#8 TODO 1: useSearchParams 를 import 하세요
-// import { useSearchParams } from 'react-router-dom'
+// import { useSearchParams } from 'react-router'
 import { movies } from '../data/movies'
 import MovieCard from '../components/MovieCard'
 import styles from '../styles/layout.module.css'
